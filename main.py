@@ -31,7 +31,7 @@ from sklearn.linear_model import LogisticRegression
 # Load your dataset
 heart_data = pd.read_csv("heart.csv")
 
-X = heart_data.drop(columns='target', axis=1)
+X = heart_data.drop(columns='target')
 Y = heart_data['target']
 
 X_train, X_test, Y_train, Y_test = train_test_split(
